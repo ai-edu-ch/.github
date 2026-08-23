@@ -22,6 +22,8 @@ KI-Schulungen für Schweizer KMU und Schulen. Praxisnah, datenschutzkonform.
 /plugin marketplace add ai-edu-ch/ai-edu-plugins
 ```
 
+**[claude-code-praxis](https://github.com/ai-edu-ch/claude-code-praxis)** - was beim täglichen Arbeiten mit Claude Code schiefgegangen ist und was daraus folgt: Lehren aus dokumentierten Vorfällen zu parallelen Sessions, Messfallen, Zugangsdaten und Hooks.
+
 ---
 
 revDSG-konform · Material auf Deutsch (de-CH) · Standort Schweiz
