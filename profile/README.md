@@ -14,6 +14,14 @@ KI-Schulungen für Schweizer KMU und Schulen. Praxisnah, datenschutzkonform.
 
 [Alle Pakete und Buchung](https://www.ai-edu.ch/pakete)
 
+## Open Source
+
+**[ai-edu-plugins](https://github.com/ai-edu-ch/ai-edu-plugins)** - Plugin-Marketplace für Claude Code, MIT-lizenziert, auf Deutsch (de-CH): Skills für den KMU-Alltag (`ai-edu-starter`), Subagents für die Mailbox (`ai-edu-mail-agents`), Hooks gegen Git-Unfälle mit parallelen Sessions (`ai-edu-git-hygiene`) und drei MCP-Server ohne Konto (`ai-edu-mcp-basis`).
+
+```
+/plugin marketplace add ai-edu-ch/ai-edu-plugins
+```
+
 ---
 
 revDSG-konform · Material auf Deutsch (de-CH) · Standort Schweiz
